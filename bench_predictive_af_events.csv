@@ -1,0 +1,3 @@
+timestamp,gpsi,event,priority_level,preempt_cap,preempt_vuln,granted_mbps,status
+1786703109.6433213,shuttle-1,REQUEST,1,MAY_PREEMPT,PREEMPTABLE,25.0,ACCEPTED
+1786703131.7039785,shuttle-1,RELEASE,,,,,RELEASED

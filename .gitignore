@@ -1,0 +1,17 @@
+# Environnement Python
+__pycache__/
+*.pyc
+
+# Logs et données brutes volumineuses -- jamais dans git
+logs/
+*.log
+telemetry_log.csv
+throughput_log.csv
+
+# CSV de résultats de run individuels -- volumineux et régénérables
+repeat_run*_throughput.csv
+repeat_run*_injection.csv
+fleetcompare_*_throughput.csv
+
+# Fichiers root créés accidentellement lors des sessions précédentes
+*.png.lock
