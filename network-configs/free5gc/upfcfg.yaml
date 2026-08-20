@@ -1,0 +1,26 @@
+version: 1.0.3
+description: UPF initial local configuration
+
+pfcp:
+  addr: 127.0.0.8
+  nodeID: 127.0.0.8
+  retransTimeout: 1s
+  maxRetrans: 3
+
+gtpu:
+  forwarder: gtp5g
+  ifList:
+    - addr: 127.0.0.8
+      type: N3
+      name: upfgtp
+      ifname: upfgtp
+
+dnnList:
+  - dnn: internet
+    cidr: 10.60.0.0/16
+    natifname: wlp0s20f3
+
+logger:
+  enable: true
+  level: info
+  reportCaller: false
